@@ -1,0 +1,70 @@
+/* Background gradient */
+.app-bg {
+  min-height: 100vh;
+  background: radial-gradient(1200px 600px at 10% 10%, #0c1f2a 0%, #0a1620 35%, #070e17 100%),
+              linear-gradient(180deg, #0b1621, #0a141d);
+  color: #e5f3ff;
+}
+
+/* Frosted glass card look */
+.glassy {
+  background: rgba(15, 25, 36, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 1.25rem;
+}
+
+/* Primary header gradient */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #1e81ff 0%, #00c2ff 50%, #00e0a1 100%);
+  border-top-left-radius: 1.25rem !important;
+  border-top-right-radius: 1.25rem !important;
+}
+
+/* Card rounded top override */
+.rounded-top-4 {
+  border-top-left-radius: 1.25rem !important;
+  border-top-right-radius: 1.25rem !important;
+}
+
+/* Inputs & selects */
+.form-select, .form-control {
+  background-color: #0e1a26;
+  color: #d6ebff;
+  border: 1px solid #12314a;
+}
+.form-select:focus, .form-control:focus {
+  border-color: #1e81ff;
+  box-shadow: 0 0 0 .2rem rgba(30, 129, 255, 0.2);
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #1e81ff, #00c2ff);
+  border: none;
+}
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+/* Alerts */
+.alert-success {
+  background-color: rgba(0, 200, 120, 0.12);
+  border: 1px solid rgba(0, 200, 120, 0.35);
+  color: #87f0c2;
+}
+.alert-warning {
+  background-color: rgba(255, 195, 80, 0.12);
+  border: 1px solid rgba(255, 195, 80, 0.35);
+  color: #ffe1a6;
+}
+.alert-danger {
+  background-color: rgba(255, 80, 110, 0.12);
+  border: 1px solid rgba(255, 80, 110, 0.35);
+  color: #ffb3c0;
+}
+
+/* Estimate badge */
+.display-estimate .badge {
+  background: linear-gradient(135deg, #00c2ff, #00e0a1);
+}
